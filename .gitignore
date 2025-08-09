@@ -1,0 +1,11 @@
+# Arquivos compilados Java
+*.class
+
+# Pastas de compilação
+/bin/
+/out/
+/build/
+/target/
+
+# VS Code
+.vscode/
